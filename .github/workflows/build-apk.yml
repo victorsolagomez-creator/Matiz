@@ -25,9 +25,18 @@ jobs:
       - name: Compilar web
         run: npm run build
 
-      - name: Inicializar Android y sincronizar
+      - name: Configurar Android y sincronizar
         run: |
-          npx cap init "Matiz" "com.matiz.app" --web-dir=dist || true
+          cat << 'EOF' > capacitor.config.json
+          {
+            "appId": "com.matiz.app",
+            "appName": "Matiz",
+            "webDir": "dist",
+            "server": {
+              "androidScheme": "https"
+            }
+          }
+          EOF
           npx cap add android
           npx cap sync android
 
