@@ -1,0 +1,6 @@
+{
+  "name": "Matiz",
+  "description": "Aplicación interactiva construida con el sistema oficial Material 3 Expressive y la experiencia visual translúcida de Android 17.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

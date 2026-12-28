@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Matiz",
+  "short_name": "Matiz",
+  "description": "Reproductor musical con Material 3 Expressive, decodificación Hi-Res y Dolby, y temática dinámica.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#2A1554",
+  "background_color": "#1B1130",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
